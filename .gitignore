@@ -1,0 +1,11 @@
+.venv/
+IndexTTS2/
+voices/
+huggingface/
+modelscope/
+outputs/
+checkpoints/
+prompts/
+examples/
+.updated
+.installed
